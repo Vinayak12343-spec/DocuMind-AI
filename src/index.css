@@ -1,0 +1,17 @@
+
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #172221;
+  background: #f6f8f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+button:focus-visible, a:focus-visible, .drop-area:focus-within { outline: 3px solid #9bcac0; outline-offset: 3px; }
+
+

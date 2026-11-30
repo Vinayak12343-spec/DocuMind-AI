@@ -1,0 +1,24 @@
+.auth-page { min-height: 100vh; max-width: 1440px; margin: 0 auto; padding: 0 7.2%; display: flex; flex-direction: column; }
+.auth-topbar { height: 86px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e4eae5; }
+.auth-card { width: min(100%, 440px); margin: auto; padding: 34px; border: 1px solid #e7ece8; border-radius: 18px; background: #fff; box-shadow: 0 20px 60px rgba(37, 65, 56, .07); }
+.auth-card .eyebrow { color: #62827b; font-size: 10px; font-weight: 700; letter-spacing: .15em; margin: 0 0 12px; }
+.auth-card h1 { color: #182522; font: 600 clamp(30px, 5vw, 40px)/1.12 'Segoe UI', system-ui, sans-serif; letter-spacing: -.045em; margin: 0 0 12px; }
+.auth-description { color: #65736f; font-size: 13px; line-height: 1.6; margin: 0 0 23px; }
+.auth-form { display: grid; gap: 9px; }
+.auth-form label { margin-top: 5px; color: #52615b; font-size: 11px; font-weight: 650; }
+.auth-form input { width: 100%; min-height: 43px; box-sizing: border-box; padding: 0 11px; border: 1px solid #d7e2dc; border-radius: 8px; color: #35443e; background: #fff; font: inherit; font-size: 13px; }
+.auth-form input:focus { outline: 2px solid #9ac3b2; outline-offset: 1px; }
+.auth-submit { min-height: 45px; margin-top: 9px; border: 0; border-radius: 9px; color: white; background: #24675b; font-size: 13px; font-weight: 650; cursor: pointer; }
+.auth-submit:hover:not(:disabled) { background: #1b554a; }
+.auth-submit:disabled, .auth-form input:disabled { opacity: .65; cursor: wait; }
+.auth-feedback { margin: 5px 0 0; font-size: 11px; line-height: 1.5; }
+.auth-feedback.info { color: #59756d; }
+.auth-feedback.success { color: #26744c; }
+.auth-feedback.error { color: #ad4c45; }
+.auth-switch { margin: 8px 0 0; color: #718078; font-size: 11px; text-align: center; }
+.auth-switch button { border: 0; padding: 0; color: #28685b; background: transparent; font: inherit; font-weight: 650; text-decoration: underline; cursor: pointer; }
+.auth-switch button:disabled { opacity: .6; }
+.auth-privacy { margin: 19px 0 0; padding-top: 16px; border-top: 1px solid #e8eeea; color: #85918b; font-size: 10px; line-height: 1.5; text-align: center; }
+.auth-footer { min-height: 66px; border-top: 1px solid #e4eae5; display: flex; justify-content: space-between; align-items: center; color: #91a09a; font-size: 10px; }
+.auth-footer span:first-child { font-weight: 700; letter-spacing: .13em; }
+@media (max-width: 600px) { .auth-page { padding: 0 6%; } .auth-topbar { height: 70px; } .auth-card { padding: 25px 20px; } .auth-footer { font-size: 9px; } }
